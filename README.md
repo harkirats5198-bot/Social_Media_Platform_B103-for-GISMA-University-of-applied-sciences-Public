@@ -15,7 +15,7 @@ application code with it.
 | Student | Harkirat Singh |
 | Student ID | GH1058393 |
 | Module | B103 Databases & Big Data |
-| GitHub repository | [add your GitHub repository URL] |
+| GitHub repository | https://github.com/harkirats5198-bot/Social_Media_Platform_B103-for-GISMA-University-of-applied-sciences-Public |
 | Video demonstration | [add your video URL] |
 
 ---
@@ -35,10 +35,7 @@ linkedin-db/
     |-- er_diagram.png        ER diagram, crow's foot notation, drawn by hand layout
     |-- data_dictionary.md    every table, column and constraint, plus the query list
     |-- report/
-    |   |-- B103_Project_Report.md
-    |   |-- B103_Project_Report.docx
     |   |-- B103_Project_Report.pdf
-    |   `-- video_script.md   notes/script for the 3-5 minute video
     `-- screenshots/
         |-- q01_profile_summary.png ... q33_conversation_function.png
         `-- query_outputs.txt   text output of running 05_queries.sql
