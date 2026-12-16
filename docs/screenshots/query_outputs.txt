@@ -1,0 +1,346 @@
+﻿ user_id | full_name  | username |             headline              | location | connection_count | post_count |                   skills                    
+---------+------------+----------+-----------------------------------+----------+------------------+------------+---------------------------------------------
+       1 | Aisha Khan | aisha_k  | Senior Data Engineer | PostgreSQL | London   |                6 |          6 | AWS, Data Modeling, PostgreSQL, Python, SQL
+(1 row)
+
+        title         |      company       | employment_type | start_date |  end_date  | is_current | location 
+----------------------+--------------------+-----------------+------------+------------+------------+----------
+ Senior Data Engineer | NovaTech Solutions | full_time       | 2022-03-01 |            | t          | London
+ Data Engineer        | DataForge          | full_time       | 2020-01-15 | 2022-02-28 | f          | London
+(2 rows)
+
+     skill     | proficiency | endorsements_received 
+---------------+-------------+-----------------------
+ SQL           |           5 |                     2
+ Data Modeling |           4 |                     1
+ PostgreSQL    |           4 |                     1
+ AWS           |           3 |                     0
+ Python        |           3 |                     0
+(5 rows)
+
+BEGIN
+INSERT 0 1
+ user_id | username  |   headline    
+---------+-----------+---------------
+      19 | temp_demo | before update
+(1 row)
+
+UPDATE 1
+ user_id | username  |   headline   
+---------+-----------+--------------
+      19 | temp_demo | after update
+(1 row)
+
+DELETE 1
+ROLLBACK
+ temp_users_left 
+-----------------
+               0
+(1 row)
+
+ requester_name | addressee_name |          created_at           
+----------------+----------------+-------------------------------
+ Tom Walker     | Robert Miller  | 2026-12-13 00:11:13.795757+01
+ Aisha Khan     | Sofia Rossi    | 2026-12-10 00:11:13.795757+01
+ Owen Price     | Aisha Khan     | 2026-11-26 00:11:13.795757+01
+(3 rows)
+
+ other_id |  other_name   |  status  |         responded_at          
+----------+---------------+----------+-------------------------------
+        8 | David Osei    | accepted | 2026-05-31 00:11:13.795757+02
+        6 | Mia Tanaka    | accepted | 2026-04-30 00:11:13.795757+02
+        5 | Lukas Braun   | accepted | 2026-04-22 00:11:13.795757+02
+        4 | Priya Sharma  | accepted | 2026-04-01 00:11:13.795757+02
+        3 | Wen Chen      | accepted | 2026-03-03 00:11:13.795757+01
+        2 | Robert Miller | accepted | 2026-02-21 00:11:13.795757+01
+(6 rows)
+
+ user_id |   full_name   
+---------+---------------
+       8 | David Osei
+       5 | Lukas Braun
+       2 | Robert Miller
+(3 rows)
+
+ user_id |   candidate   | location  | mutual_connections 
+---------+---------------+-----------+--------------------
+       9 | In├¬s Costa    | Lisbon    |                  3
+      13 | Nora Lind     | Stockholm |                  2
+      11 | Julia Fischer | Berlin    |                  1
+      12 | Sam Novak     | Toronto   |                  1
+      10 | Tom Walker    | London    |                  1
+(5 rows)
+
+ location  |   full_name   | connection_count | location_rank 
+-----------+---------------+------------------+---------------
+ Amsterdam | Lukas Braun   |                4 |             1
+ Berlin    | Robert Miller |                5 |             1
+ Berlin    | Julia Fischer |                1 |             2
+ Lisbon    | In├¬s Costa    |                5 |             1
+ London    | Aisha Khan    |                6 |             1
+ London    | David Osei    |                4 |             2
+ London    | Priya Sharma  |                3 |             3
+ London    | Tom Walker    |                2 |             4
+ London    | Owen Price    |                0 |             5
+ Madrid    | Ruth Vega     |                1 |             1
+ Milan     | Sofia Rossi   |                5 |             1
+ Stockholm | Nora Lind     |                2 |             1
+ Sydney    | Mia Tanaka    |                4 |             1
+ Toronto   | Wen Chen      |                6 |             1
+ Toronto   | Sam Novak     |                2 |             2
+(15 rows)
+
+      company       | followers 
+--------------------+-----------
+ BrightAI Labs      |         3
+ NovaTech Solutions |         3
+ CloudWorks         |         2
+ FinEdge Bank       |         2
+ DataForge          |         1
+ HealthGrid         |         1
+(6 rows)
+
+ post_id |  author_name  |          created_at           |                                          excerpt                                           | reaction_count | comment_count 
+---------+---------------+-------------------------------+--------------------------------------------------------------------------------------------+----------------+---------------
+      28 | David Osei    | 2026-12-15 20:11:13.812016+01 | Remote team tips for staying close to production data.                                     |              4 |             2
+       8 | Aisha Khan    | 2026-12-15 00:11:13.807039+01 | Sharing this again because the index advice below is still the best short explanation I ha |              5 |             2
+       2 | Wen Chen      | 2026-12-15 00:11:13.807039+01 | Data modelling tip: if a column needs a CHECK that mentions two other columns, that is usu |              4 |             2
+      57 | Priya Sharma  | 2026-12-14 15:11:13.812016+01 | Cloud costs down after moving two jobs to hourly batch runs.                               |              3 |             2
+       1 | Robert Miller | 2026-12-14 00:11:13.807039+01 | A partial index on posts(content) is not enough, you need a GIN index for full text search |              4 |             7
+       5 | Mia Tanaka    | 2026-12-14 00:11:13.807039+01 | Shared notes from our postgres session: connection pooling first, fancy indexes second.    |              4 |             2
+      10 | David Osei    | 2026-12-14 00:11:13.807039+01 | Data contracts helped more than another dashboard format argument.                         |              4 |             2
+      30 | Aisha Khan    | 2026-12-13 18:11:13.812016+01 | Notes on sql indexing for junior analysts, with examples.                                  |              4 |             2
+      58 | David Osei    | 2026-12-13 14:11:13.812016+01 | Remote team tips for staying close to production data.                                     |              5 |             2
+       3 | Aisha Khan    | 2026-12-13 00:11:13.807039+01 | Window functions finally clicked for me once I stopped thinking row by row. RANK over a pa |              4 |             2
+(10 rows)
+
+ reaction_type | reactions | last_7_days 
+---------------+-----------+-------------
+ insightful    |        48 |          18
+ celebrate     |        44 |          13
+ support       |        44 |          13
+ funny         |        43 |          12
+ love          |        43 |          13
+ like          |        43 |          12
+(6 rows)
+
+ post_id |  author_name  | engagement_score | reaction_count | comment_count | repost_count |                                excerpt                                 
+---------+---------------+------------------+----------------+---------------+--------------+------------------------------------------------------------------------
+       1 | Robert Miller |               21 |              4 |             7 |            1 | A partial index on posts(content) is not enough, you need a GIN index 
+      56 | Ruth Vega     |               11 |              7 |             2 |            0 | Career notes: portfolio projects that actually helped in interviews.
+       7 | Sofia Rossi   |               11 |              4 |             2 |            1 | Design tokens defined once in a spreadsheet, then generated into code.
+      31 | Lukas Braun   |               11 |              4 |             2 |            1 | Lessons from a data migration that ran over one weekend.
+      29 | Sam Novak     |                9 |              5 |             2 |            0 | Machine learning models need boring data pipelines first.
+(5 rows)
+
+     hashtag      | posts_30d 
+------------------+-----------
+ #data            |        15
+ #postgres        |        15
+ #sql             |        15
+ #design          |        14
+ #machinelearning |        14
+ #careers         |        13
+ #remote          |        13
+ #cloud           |        12
+(8 rows)
+
+ depth |                                    comment                                    |          created_at           
+-------+-------------------------------------------------------------------------------+-------------------------------
+     0 | Wen Chen: We tried the same thing and the planner finally behaved once        | 2026-12-14 00:11:13.819684+01
+     1 |   Aisha Khan: That exact match point is the bit people miss. Worth adding     | 2026-12-14 00:11:13.819684+01
+     0 | Lukas Braun: How big was the table when you measured this?                    | 2026-12-15 00:11:13.819684+01
+     1 |   Robert Miller: About fifty million rows, nightly batch window. Numbers in t | 2026-12-15 00:11:13.819684+01
+     0 | Mia Tanaka: Containers make this easier to rehearse before production.        | 2026-12-15 12:11:13.819684+01
+(5 rows)
+
+ user_id |   full_name   
+---------+---------------
+       2 | Robert Miller
+       3 | Wen Chen
+(2 rows)
+
+ skill_only_user_1_has 
+-----------------------
+ AWS
+ Python
+(2 rows)
+
+ post_id | author_id | original_author | reposts 
+---------+-----------+-----------------+---------
+       1 |         2 | Robert Miller   |       1
+       7 |         7 | Sofia Rossi     |       1
+      19 |         2 | Robert Miller   |       1
+      31 |         5 | Lukas Braun     |       1
+      43 |         8 | David Osei      |       1
+(5 rows)
+
+ post_id |    author     | rank_score  |                                     excerpt                                      
+---------+---------------+-------------+----------------------------------------------------------------------------------
+       1 | Robert Miller | 0.075990885 | A partial index on posts(content) is not enough, you need a GIN index for full t
+      30 | Aisha Khan    |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      60 | Aisha Khan    |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      12 | Priya Sharma  |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      42 | Priya Sharma  |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+       5 | Mia Tanaka    |  0.06079271 | Shared notes from our postgres session: connection pooling first, fancy indexes 
+      24 | Sofia Rossi   |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      54 | Sofia Rossi   |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      36 | Tom Walker    |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+      18 | Nora Lind     |  0.06079271 | Notes on sql indexing for junior analysts, with examples.
+(10 rows)
+
+ conversation_id |          other_participants          | last_sender |                  last_message                  |            sent_at            | unread 
+-----------------+--------------------------------------+-------------+------------------------------------------------+-------------------------------+--------
+               6 | Lukas Braun                          | Lukas Braun | Quick update from me on the query tuning.      | 2026-12-16 00:11:13.840938+01 | t
+               7 | Lukas Braun, Robert Miller, Wen Chen | Wen Chen    | Quick update from me on the query tuning.      | 2026-12-15 21:11:13.840938+01 | t
+               1 | Robert Miller                        | Aisha Khan  | Can we keep this thread to the release notes?  | 2026-12-14 17:11:13.840938+01 | f
+               2 | Wen Chen                             | Wen Chen    | I pushed the dashboard change this morning.    | 2026-12-13 16:11:13.840938+01 | f
+               3 | Priya Sharma                         | Aisha Khan  | Reminder: backups before the migration window. | 2026-12-13 00:11:13.840938+01 | f
+(5 rows)
+
+ user_id |   full_name   | unread_messages 
+---------+---------------+-----------------
+       1 | Aisha Khan    |               7
+       2 | Robert Miller |               7
+       6 | Mia Tanaka    |               4
+       4 | Priya Sharma  |               4
+       5 | Lukas Braun   |               2
+       7 | Sofia Rossi   |               2
+       3 | Wen Chen      |               2
+(7 rows)
+
+ user_id | full_name  
+---------+------------
+       8 | David Osei
+       6 | Mia Tanaka
+(2 rows)
+
+ job_id |           title           |    company    | matching_skills |    matched_on    
+--------+---------------------------+---------------+-----------------+------------------
+      2 | Machine Learning Engineer | BrightAI Labs |               3 | AWS, Python, SQL
+      7 | DevOps Engineer           | CloudWorks    |               2 | AWS, PostgreSQL
+      4 | Backend Engineer          | CloudWorks    |               1 | PostgreSQL
+      8 | Financial Analyst         | FinEdge Bank  |               1 | SQL
+(4 rows)
+
+ job_id |           title           | applications | submitted | under_review | interview | offered | rejected | withdrawn | offer_rate_pct 
+--------+---------------------------+--------------+-----------+--------------+-----------+---------+----------+-----------+----------------
+      3 | Data Engineer             |            6 |         1 |            1 |         1 |       1 |        1 |         1 |           16.7
+      1 | Senior SQL Developer      |            4 |         1 |            1 |         1 |       0 |        1 |         0 |            0.0
+      4 | Backend Engineer          |            3 |         1 |            1 |         0 |       0 |        0 |         1 |            0.0
+      7 | DevOps Engineer           |            3 |         0 |            0 |         1 |       1 |        0 |         1 |           33.3
+      2 | Machine Learning Engineer |            3 |         1 |            0 |         1 |       0 |        1 |         0 |            0.0
+      8 | Financial Analyst         |            2 |         1 |            0 |         1 |       0 |        0 |         0 |            0.0
+      5 | Product Designer          |            2 |         1 |            0 |         1 |       0 |        0 |         0 |            0.0
+      6 | Junior Data Analyst       |            1 |         0 |            1 |         0 |       0 |        0 |         0 |            0.0
+(8 rows)
+
+      skill       | active_jobs_needing_it 
+------------------+------------------------
+ PostgreSQL       |                      4
+ SQL              |                      4
+ Docker           |                      3
+ AWS              |                      2
+ Communication    |                      2
+ Data Modeling    |                      2
+ JavaScript       |                      2
+ Excel            |                      1
+ Machine Learning |                      1
+ Python           |                      1
+(10 rows)
+
+ job_id |           title           |    company_name    |          expires_at           | days_left 
+--------+---------------------------+--------------------+-------------------------------+-----------
+      4 | Backend Engineer          | CloudWorks         | 2026-12-18 00:11:13.843019+01 |         1
+      3 | Data Engineer             | NovaTech Solutions | 2026-12-21 00:11:13.843019+01 |         4
+      2 | Machine Learning Engineer | BrightAI Labs      | 2026-12-26 00:11:13.843019+01 |         9
+      8 | Financial Analyst         | FinEdge Bank       | 2026-12-28 00:11:13.843019+01 |        11
+(4 rows)
+
+ user_id |   applicant   |    status    |          applied_at           
+---------+---------------+--------------+-------------------------------
+       5 | Lukas Braun   | under_review | 2026-12-14 00:11:13.847613+01
+      14 | Owen Price    | withdrawn    | 2026-12-14 00:11:13.847613+01
+      12 | Sam Novak     | rejected     | 2026-12-14 00:11:13.847613+01
+       1 | Aisha Khan    | submitted    | 2026-12-15 00:11:13.847613+01
+       9 | In├¬s Costa    | offered      | 2026-12-15 00:11:13.847613+01
+       2 | Robert Miller | interview    | 2026-12-15 00:11:13.847613+01
+(6 rows)
+
+ group_id |           name           | visibility | members | posts | comments_on_group_posts 
+----------+--------------------------+------------+---------+-------+-------------------------
+        2 | Data Engineering Careers | public     |       6 |     5 |                      10
+        1 | PostgreSQL Practitioners | public     |       5 |     4 |                       8
+        4 | Design Systems           | public     |       4 |     1 |                       2
+        3 | Remote Work Club         | private    |       4 |     2 |                       4
+(4 rows)
+
+ user_id |   full_name   | endorsements_received | endorsed_skills 
+---------+---------------+-----------------------+-----------------
+       1 | Aisha Khan    |                     4 |               3
+       5 | Lukas Braun   |                     3 |               2
+       2 | Robert Miller |                     3 |               3
+       3 | Wen Chen      |                     3 |               2
+       6 | Mia Tanaka    |                     2 |               2
+       4 | Priya Sharma  |                     2 |               2
+       7 | Sofia Rossi   |                     2 |               2
+       8 | David Osei    |                     1 |               1
+       9 | In├¬s Costa    |                     1 |               1
+      10 | Tom Walker    |                     1 |               1
+(10 rows)
+
+ signup_month | new_users | cumulative_users 
+--------------+-----------+------------------
+ 2025-10-01   |         1 |                1
+ 2025-11-01   |         2 |                3
+ 2025-12-01   |         1 |                4
+ 2026-01-01   |         1 |                5
+ 2026-02-01   |         1 |                6
+ 2026-03-01   |         1 |                7
+ 2026-04-01   |         1 |                8
+ 2026-05-01   |         1 |                9
+ 2026-06-01   |         1 |               10
+ 2026-07-01   |         1 |               11
+ 2026-08-01   |         1 |               12
+ 2026-09-01   |         1 |               13
+ 2026-10-01   |         1 |               14
+ 2026-11-01   |         1 |               15
+(14 rows)
+
+ user_id | full_name  |          updated_at           
+---------+------------+-------------------------------
+      14 | Owen Price | 2026-02-19 00:11:13.774756+01
+      15 | Ruth Vega  | 2026-05-30 00:11:13.774756+02
+(2 rows)
+
+ user_id |   full_name   | total | unread |     latest_notification      
+---------+---------------+-------+--------+------------------------------
+       1 | Aisha Khan    |     5 |      3 | 2026-12-15 00:11:13.85297+01
+       2 | Robert Miller |     3 |      2 | 2026-12-14 00:11:13.85297+01
+      11 | Julia Fischer |     1 |      1 | 2026-12-15 00:11:13.85297+01
+       9 | In├¬s Costa    |     1 |      1 | 2026-12-15 04:11:13.85297+01
+       6 | Mia Tanaka    |     1 |      1 | 2026-12-15 00:11:13.85297+01
+       7 | Sofia Rossi   |     1 |      1 | 2026-12-15 19:11:13.85297+01
+       3 | Wen Chen      |     1 |      1 | 2026-12-15 12:11:13.85297+01
+      14 | Owen Price    |     0 |      1 | 
+      15 | Ruth Vega     |     0 |      1 | 
+      10 | Tom Walker    |     0 |      1 | 
+(10 rows)
+
+BEGIN
+ existing_conversation 
+-----------------------
+                     1
+(1 row)
+
+ newly_created_conversation 
+----------------------------
+                         12
+(1 row)
+
+ROLLBACK
+ conversations_with_user_15_after_rollback 
+-------------------------------------------
+                                         0
+(1 row)
+
