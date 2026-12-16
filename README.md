@@ -16,7 +16,7 @@ application code with it.
 | Student ID | GH1058393 |
 | Module | B103 Databases & Big Data |
 | GitHub repository | https://github.com/harkirats5198-bot/Social_Media_Platform_B103-for-GISMA-University-of-applied-sciences-Public |
-| Video demonstration | [add your video URL] |
+| Video demonstration | https://youtu.be/25YEcK_7Mg8?si=P0F94DvdkSpQZdKU |
 
 ---
 
@@ -158,15 +158,7 @@ rejected (both matter for Q8); users 14 and 15 have not updated their profiles
 in over 180 days (Q31); users 2 and 3 have reacted to every post by user 15
 (Q16); one job advert has already expired (Q6/Q23/Q25 exclude it).
 
-## 6. Report and video
-
-The written report is in `docs/report/` as Markdown, Word and PDF. The cover
-has my name and ID; the GitHub and video links at the top of this README need
-adding there too before submission. `docs/report/video_script.md` is the
-script/shot list I used for the 3-5 minute demonstration video, including
-which screenshot to show if a live query is slow on the day.
-
-## 7. Checklist before submitting
+## 6. Checklist before submitting
 
 - [x] All five SQL files run end-to-end on PostgreSQL 17.4 with
       `ON_ERROR_STOP=1`, starting from an empty database.
